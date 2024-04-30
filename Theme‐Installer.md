@@ -1,0 +1,1 @@
+https://github.com/premiumcontaothemes/pct_theme_installer/releases
